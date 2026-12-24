@@ -1,0 +1,123 @@
+{
+  "model_name": "XGBoost",
+  "features": [
+    "danceability",
+    "energy",
+    "loudness",
+    "speechiness",
+    "acousticness",
+    "instrumentalness",
+    "liveness",
+    "valence",
+    "tempo",
+    "duration_ms",
+    "key",
+    "time_signature",
+    "mode",
+    "explicit"
+  ],
+  "genres": [
+    "classical",
+    "edm",
+    "hip-hop",
+    "jazz",
+    "metal"
+  ],
+  "genre_profiles": {
+    "classical": {
+      "danceability": 0.377,
+      "energy": 0.14,
+      "loudness": -20.526,
+      "speechiness": 0.0428,
+      "acousticness": 0.974,
+      "instrumentalness": 0.8555,
+      "liveness": 0.119,
+      "valence": 0.3425,
+      "tempo": 104.102,
+      "duration_ms": 192266.5,
+      "key": 5.0,
+      "time_signature": 4.0,
+      "mode": 1.0,
+      "explicit": 0.0
+    },
+    "edm": {
+      "danceability": 0.658,
+      "energy": 0.762,
+      "loudness": -5.098,
+      "speechiness": 0.0509,
+      "acousticness": 0.0697,
+      "instrumentalness": 3e-06,
+      "liveness": 0.136,
+      "valence": 0.46,
+      "tempo": 122.98,
+      "duration_ms": 191248.0,
+      "key": 6.0,
+      "time_signature": 4.0,
+      "mode": 1.0,
+      "explicit": 0.0
+    },
+    "hip-hop": {
+      "danceability": 0.732,
+      "energy": 0.698,
+      "loudness": -5.891,
+      "speechiness": 0.0948,
+      "acousticness": 0.16,
+      "instrumentalness": 0.0,
+      "liveness": 0.135,
+      "valence": 0.547,
+      "tempo": 110.983,
+      "duration_ms": 205200.0,
+      "key": 6.0,
+      "time_signature": 4.0,
+      "mode": 0.0,
+      "explicit": 0.0
+    },
+    "jazz": {
+      "danceability": 0.527,
+      "energy": 0.34,
+      "loudness": -10.7395,
+      "speechiness": 0.0388,
+      "acousticness": 0.767,
+      "instrumentalness": 2.2e-05,
+      "liveness": 0.1195,
+      "valence": 0.4285,
+      "tempo": 110.5745,
+      "duration_ms": 197413.0,
+      "key": 5.0,
+      "time_signature": 4.0,
+      "mode": 1.0,
+      "explicit": 0.0
+    },
+    "metal": {
+      "danceability": 0.472,
+      "energy": 0.884,
+      "loudness": -5.044,
+      "speechiness": 0.05365,
+      "acousticness": 0.003385,
+      "instrumentalness": 0.000161,
+      "liveness": 0.1475,
+      "valence": 0.401,
+      "tempo": 127.142,
+      "duration_ms": 239766.0,
+      "key": 6.0,
+      "time_signature": 4.0,
+      "mode": 1.0,
+      "explicit": 0.0
+    }
+  },
+  "metrics": {
+    "cv_macro_f1": 0.7874888610399132,
+    "test_macro_f1": 0.803,
+    "test_accuracy": 0.813,
+    "test_roc_auc": 0.964
+  },
+  "n_samples": 3596,
+  "trained_on": "full_clean_dataset",
+  "trained_at": "2026-12-24T19:11:36+00:00",
+  "versions": {
+    "sklearn": "1.9.0",
+    "xgboost": "3.5.0",
+    "pandas": "3.0.5",
+    "numpy": "2.5.2"
+  }
+}
