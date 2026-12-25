@@ -44,7 +44,7 @@ Co-authored-by: Vldiiii
 
 ```bash
 # 1. окружение
-git clone https://github.com/<username>/spotify-genre-classifier.git
+git clone https://github.com/alteroly/spotify-genre-classifier.git
 cd spotify-genre-classifier
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
